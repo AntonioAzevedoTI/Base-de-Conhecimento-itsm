@@ -1,0 +1,25 @@
+<<<<<<< HEAD
+# Ignorar modelos locais e arquivos temporários do Office
+*.docx
+*.DOCX
+*.doc
+=======
+# Build and Release Folders
+bin-debug/
+bin-release/
+[Oo]bj/
+[Bb]in/
+
+# Other files and folders
+.settings/
+
+# Executables
+*.swf
+*.air
+*.ipa
+*.apk
+
+# Project files, i.e. `.project`, `.actionScriptProperties` and `.flexProperties`
+# should NOT be excluded as they contain compiler settings and other important
+# information for Eclipse / Flash Builder.
+>>>>>>> 83708e7a4bc8433f8a257a64a4a1f22c12a1676e
