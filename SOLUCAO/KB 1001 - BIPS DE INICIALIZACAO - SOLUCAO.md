@@ -40,11 +40,12 @@ Matriz de Bips: Causa e Solução.
 Mal contato nos módulos de memória RAM, oxidação nos conectores, falha em módulo de RAM ou placa de vídeo, instabilidade de alimentação ou configuração corrompida na BIOS/UEFI que impede a conclusão do POST.
 
 4. **Solução Aplicada:**
-5. Remoção de periféricos e limpeza/reencaixe dos módulos de memória RAM em slots testados.
-6. Reencaixe da placa de vídeo (ou teste sem ela, quando aplicável) e conferência dos cabos de energia internos.
-7. Execução do _clear_ CMOS/reset de BIOS quando necessário e reconfiguração de data/hora e modo de _boot_.
-8. Substituição do componente defeituoso (módulo de RAM, placa de vídeo, fonte ou placa-mãe) caso o erro persista no isolamento.
-9. **Prevenção:**
+  1) Remoção de periféricos e limpeza/reencaixe dos módulos de memória RAM em slots testados.
+  2) Reencaixe da placa de vídeo (ou teste sem ela, quando aplicável) e conferência dos cabos de energia internos.
+  3) Execução do _clear_ CMOS/reset de BIOS quando necessário e reconfiguração de data/hora e modo de _boot_.
+  4) Substituição do componente defeituoso (módulo de RAM, placa de vídeo, fonte ou placa-mãe) caso o erro persista no isolamento.
+
+5. **Prevenção:**
 
 - Realizar manutenção preventiva periódica nos equipamentos (limpeza interna e verificação de conexões).
 - Manter proteção elétrica adequada, uso de réguas de proteção/_nobreaks_ reduz os picos e quedas de energia.
